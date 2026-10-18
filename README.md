@@ -1,26 +1,19 @@
-## Hi there I'm Rikin!
+# Rikin Rikhi
 
- I'm a Cybersecurity learner passionate about securing web applications and building real-world projects.
+Penetration tester based in New Delhi. I test web apps, APIs, Android apps and cloud setups (AWS, Firebase, Cloudflare) on production platforms.
 
----
+### What I've done
+- Found a critical unauthenticated Firebase Realtime Database exposure (full read/write) and helped the developers lock it down
+- Built a Python framework that automates recon, crawling, Nuclei scanning and reporting
+- Wrote VulnHub and TryHackMe walkthroughs on [Medium](https://medium.com/@rikinhuh)
 
-   I’m currently working on
-- Web Security & Defensive Cybersecurity
-- Practicing Python for automation & security
+### What I'm working on
+- AWS security
+- Web security labs on PortSwigger Web Security Academy
+- Security for AI/LLM applications
 
+### Tools
+Burp Suite · Nuclei · Nmap · Metasploit · Python
 
----
-
-###  I’m looking for help with
-- Learning advanced cybersecurity concepts
-- Real-world pentesting practice & labs
-- Building strong cybersecurity projects 
-
----
-
-###  Ask me about
-- Cybersecurity 
-- Web security / OWASP
-- Python programming
-- Linux
-
+### Contact
+[LinkedIn](https://linkedin.com/in/rikin-rikhi) · [Medium](https://medium.com/@rikinhuh)
