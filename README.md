@@ -19,7 +19,6 @@
 - 🔎 **Penetration Tester at Alfennzo NextGen**: intern Oct 2025, full-time Feb 2026 (promoted in four months)
 - 🛡️ I test production **web apps, APIs, Android apps and cloud setups**
 - 🚀 I build, secure and deploy **[SafeQRs](https://safeqrs.com)** and **[Exchangee](https://exchangee.in)** on Azure + Cloudflare
-- 🤖 Now learning **AI / LLM security**: red-teaming RAG apps, agents and MCP servers
 - ✍️ CTF walkthroughs on **[Medium](https://medium.com/@rikinhuh)** ([index](https://github.com/rikinhuh/ctf-writeups))
 
 ### 🛡️ Security work
@@ -61,17 +60,6 @@ Android/iOS app, Node.js API, website and admin.
 - **DevOps:** Azure VM behind Caddy, MongoDB Atlas with a least-privilege user and IP
   allow-list, read-only deploy keys, nightly backups, website and admin auto-deployed to
   Cloudflare Workers
-
-### 🤖 What I'm working on
-
-A 6-month AI security plan, starting **30 Nov 2026**. I'm doing it in public in [**ai-security-journey**](https://github.com/rikinhuh/ai-security-journey):
-
-| Month | Focus |
-|---|---|
-| 1–2 | How LLMs work → build RAG apps, agents and MCP servers |
-| 3–4 | Break them: **OWASP Top 10 for LLM Apps & Agentic AI**, prompt injection, data leaks |
-| 5 | Defend them: guardrails, least-privilege tools, a CI gate on attack success rate |
-| 6 | Prove it: write-ups, CTFs (Gandalf, Crucible, Gray Swan Arena), an AI red-team cert |
 
 ### 🧰 Toolbox
 
