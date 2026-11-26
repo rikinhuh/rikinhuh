@@ -20,7 +20,7 @@
 - 🛡️ I test production **web apps, APIs, Android apps and cloud setups**
 - 🚀 I build, secure and deploy **[SafeQRs](https://safeqrs.com)** and **[Exchangee](https://exchangee.in)** on Azure + Cloudflare
 - 🤖 Now learning **AI / LLM security**: red-teaming RAG apps, agents and MCP servers
-- ✍️ CTF walkthroughs on **[Medium](https://medium.com/@rikinhuh)**
+- ✍️ CTF walkthroughs on **[Medium](https://medium.com/@rikinhuh)** ([index](https://github.com/rikinhuh/ctf-writeups))
 
 ### 🛡️ Security work
 
@@ -34,9 +34,9 @@
 
 ### 🚀 Things I've built and secured
 
-> The code is in private company repos. Here's what I did on each.
+> The code is in private company repos. Each has a public **case study**: architecture, security design, what I found and fixed, and DevOps.
 
-#### 📍 [SafeQRs](https://safeqrs.com): QR safety stickers
+#### 📍 [SafeQRs](https://safeqrs.com): QR safety stickers · [case study →](https://github.com/rikinhuh/safeqrs-case-study)
 
 A stranger scans the sticker to alert the owner's family or call the owner over private WebRTC,
 without ever seeing their number. Android/iOS app, Node.js API, website and admin.
@@ -51,7 +51,7 @@ without ever seeing their number. Android/iOS app, Node.js API, website and admi
   one-command setup); website and admin on Cloudflare Workers with security headers and
   GitHub Actions CI
 
-#### 🔁 [Exchangee](https://exchangee.in): a swap app for students across India
+#### 🔁 [Exchangee](https://exchangee.in): a swap app for students across India · [case study →](https://github.com/rikinhuh/exchangee-case-study)
 
 Android/iOS app, Node.js API, website and admin.
 
@@ -64,7 +64,7 @@ Android/iOS app, Node.js API, website and admin.
 
 ### 🤖 What I'm working on
 
-A 6-month AI security plan, starting **30 Nov 2026**:
+A 6-month AI security plan, starting **30 Nov 2026**. I'm doing it in public in [**ai-security-journey**](https://github.com/rikinhuh/ai-security-journey):
 
 | Month | Focus |
 |---|---|
